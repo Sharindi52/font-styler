@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Google Font Changer",
+  "version": "1.0",
+  "description": "Change font size and font style on Google search page.",
+  
+  "permissions": ["activeTab", "scripting"],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Font Controller"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
